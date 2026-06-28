@@ -1,0 +1,21 @@
+{
+  "images" : [
+    {
+      "filename" : "purple-macbook-pro-stock-5k-5120x2880-4026.jpg",
+      "idiom" : "universal",
+      "scale" : "1x"
+    },
+    {
+      "idiom" : "universal",
+      "scale" : "2x"
+    },
+    {
+      "idiom" : "universal",
+      "scale" : "3x"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}
